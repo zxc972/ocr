@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+results/
+qwen_smoke_1.json

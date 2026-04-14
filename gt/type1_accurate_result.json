@@ -1,0 +1,118 @@
+{
+    "batch_id": "2d4dbc726b904cd2814468f833ef435e",
+    "failed": 0,
+    "results": {
+        "1.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "95832102208",
+                "factory": "20375",
+                "size": "160/84A",
+                "specifications": "8",
+                "style_number": "B250245288"
+
+
+            },
+            "status": "success"
+        },
+        "2.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "94727333618",
+                "factory": "20476",
+                "size": "175/96A",
+                "specifications": "18",
+                "style_number": "B250131008"
+            },
+            "status": "success"
+        },
+        "3.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "94539639918",
+                "factory": "20476",
+                "size": "180/100A",
+                "specifications": "18",
+                "style_number": "B250131008"
+            },
+            "status": "success"
+        },
+        "4.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "94814603218",
+                "factory": "20476",
+                "size": "175/96A",
+                "specifications": "18",
+                "style_number": "B250131008"
+            },
+            "status": "success"
+        },
+        "5.jpg": {
+            "data": {
+                "color": "秘釉色",
+                "color_code": "7475",
+                "customerName": "94545154118",
+                "factory": "20476",
+                "size": "170/92A",
+                "specifications": "18",
+                "style_number": "B250131008"
+            },
+            "status": "success"
+        },
+        "6.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "95156823214",
+                "factory": "20476",
+                "size": "170/92A",
+                "specifications": "14",
+                "style_number": "B250131024"
+            },
+            "status": "success"
+        },
+        "7.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "95156833014",
+                "factory": "20476",
+                "size": "170/92A",
+                "specifications": "14",
+                "style_number": "B250131024"
+            },
+            "status": "success"
+        },
+        "8.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "95468496407",
+                "factory": "20476",
+                "size": "175/96A",
+                "specifications": "7",
+                "style_number": "B250244148"
+            },
+            "status": "success"
+        },
+        "9.jpg": {
+            "data": {
+                "color": "黑色",
+                "color_code": "8056",
+                "customerName": "94726749514",
+                "factory": "20476",
+                "size": "205/120A",
+                "specifications": "14",
+                "style_number": "B250131007"
+            },
+            "status": "success"
+        }
+    },
+    "successful": 9,
+    "total_images": 9
+}

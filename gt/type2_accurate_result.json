@@ -1,0 +1,256 @@
+{
+    "batch_id": "e1d8247afe0d4dabb60297dd48472275",
+    "failed": 0,
+    "results": {
+        "1.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8GKDJK3XL",
+                "po": "6000874047",
+                "quantity": "3"
+            },
+            "status": "success"
+        },
+        "10.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3S",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "11.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3M",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "31.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3XL",
+                "po": "6000874220",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "12.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3XXL",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "13.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "14.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "15.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "16.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "17.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "18.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3M",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "19.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3L",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "2.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8GKDJK3XL",
+                "po": "6000874047",
+                "quantity": "3"
+            },
+            "status": "success"
+        },
+        "20.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "21.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3XXL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "22.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "23.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "24.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "25.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "26.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "27.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK33XL",
+                "po": "6000873800",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "29.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3XL",
+                "po": "6000874220",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "3.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8GKDJK3XL",
+                "po": "6000874047",
+                "quantity": "3"
+            },
+            "status": "success"
+        },
+        "30.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8CK7QLIL",
+                "po": "6000897443",
+                "quantity": "14"
+            },
+            "status": "success"
+        },
+        "4.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8GKDJK3XL",
+                "po": "6000874047",
+                "quantity": "3"
+            },
+            "status": "success"
+        },
+        "5.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8GKDJK3XL",
+                "po": "6000874047",
+                "quantity": "3"
+            },
+            "status": "success"
+        },
+        "6.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3S",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "28.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3S",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "7.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3S",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "8.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3S",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        },
+        "9.jpg": {
+            "data": {
+                "kuanhaosehaochima": "NF0A8DG2JK3S",
+                "po": "6000873805",
+                "quantity": "18"
+            },
+            "status": "success"
+        }
+    },
+    "successful": 31,
+    "total_images": 31
+}
