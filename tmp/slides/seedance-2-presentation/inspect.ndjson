@@ -1,0 +1,328 @@
+{"kind":"deck","id":"seedance-2-presentation","slideCount":9,"slideSize":{"width":1280,"height":720}}
+{"kind":"slide","slide":1,"id":"kodl7a"}
+{"kind":"slide","slide":2,"id":"zs2g2h"}
+{"kind":"slide","slide":3,"id":"nht9hq"}
+{"kind":"slide","slide":4,"id":"hge69g"}
+{"kind":"slide","slide":5,"id":"n8mcyd"}
+{"kind":"slide","slide":6,"id":"8y2ska"}
+{"kind":"slide","slide":7,"id":"ah8bou"}
+{"kind":"slide","slide":8,"id":"1pum6l"}
+{"kind":"slide","slide":9,"id":"ks2c50"}
+{"kind":"shape","slide":1,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":1,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":1,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":1,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":1,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":1,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":1,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":1,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":1,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":1,"id":"11","role":"cover contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":1,"id":"12","role":"cover accent rule","shapeType":"rect","bbox":[64,86,7,455]}
+{"kind":"textbox","slide":1,"id":"13","role":"kicker","text":"PAPER READING","textPreview":"PAPER READING","textChars":13,"textLines":1,"bbox":[86,88,520,26]}
+{"kind":"textbox","slide":1,"id":"14","role":"cover title","text":"Seedance 2.0\nAdvancing Video Generation for World Complexity","textPreview":"Seedance 2.0 | Advancing Video Generation for World Complexity","textChars":60,"textLines":2,"bbox":[82,130,785,184]}
+{"kind":"textbox","slide":1,"id":"15","role":"cover subtitle","text":"一篇面向产品化视频生成的系统论文：强调真实世界复杂度、多模态控制与原生音视频联合生成。","textPreview":"一篇面向产品化视频生成的系统论文：强调真实世界复杂度、多模态控制与原生音视频联合生成。","textChars":43,"textLines":1,"bbox":[86,326,610,86]}
+{"kind":"shape","slide":1,"id":"16","role":"cover moment panel","shapeType":"roundRect","bbox":[86,456,390,92]}
+{"kind":"textbox","slide":1,"id":"17","role":"cover moment","text":"核心判断：这更像一篇系统能力报告，而不是方法细节完全公开的研究论文。","textPreview":"核心判断：这更像一篇系统能力报告，而不是方法细节完全公开的研究论文。","textChars":34,"textLines":1,"bbox":[112,478,336,40]}
+{"kind":"textbox","slide":1,"id":"18","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":2,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":2,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":2,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":2,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":2,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":2,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":2,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":2,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":2,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":2,"id":"11","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":2,"id":"12","role":"header","text":"AT A GLANCE","textPreview":"AT A GLANCE","textChars":11,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":2,"id":"13","role":"header","text":"02 / 09","textPreview":"02 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":2,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":2,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":2,"id":"16","role":"title","text":"论文到底在讲什么","textPreview":"论文到底在讲什么","textChars":8,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":2,"id":"17","role":"subtitle","text":"一句话概括：Seedance 2.0 试图把文本、图像、音频、视频四类条件统一到一个原生音视频生成框架里。","textPreview":"一句话概括：Seedance 2.0 试图把文本、图像、音频、视频四类条件统一到一个原生音视频生成框架里。","textChars":53,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":2,"id":"18","role":"card panel: 定位","shapeType":"roundRect","bbox":[84,394,355.3333333333333,208]}
+{"kind":"shape","slide":2,"id":"19","role":"card accent: 定位","shapeType":"rect","bbox":[84,394,8,208]}
+{"kind":"shape","slide":2,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[106,418,54,54]}
+{"kind":"shape","slide":2,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[122,447,6,12]}
+{"kind":"shape","slide":2,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[131,439,6,20]}
+{"kind":"shape","slide":2,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[140,432,6,27]}
+{"kind":"textbox","slide":2,"id":"24","role":"card label","text":"定位","textPreview":"定位","textChars":2,"textLines":1,"bbox":[172,416,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"25","role":"card body: 定位","text":"面向大规模创作平台的原生 audio-video\n生成模型，目标是提升质量、可控性与生产可用度。","textPreview":"面向大规模创作平台的原生 audio-video | 生成模型，目标是提升质量、可控性与生产可用度。","textChars":48,"textLines":2,"bbox":[108,480,307.3333333333333,100]}
+{"kind":"shape","slide":2,"id":"26","role":"card panel: 输入输出","shapeType":"roundRect","bbox":[463.3333333333333,394,355.3333333333333,208]}
+{"kind":"shape","slide":2,"id":"27","role":"card accent: 输入输出","shapeType":"rect","bbox":[463.3333333333333,394,8,208]}
+{"kind":"shape","slide":2,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,418,54,54]}
+{"kind":"shape","slide":2,"id":"29","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,436,10,10]}
+{"kind":"shape","slide":2,"id":"30","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,445,10,10]}
+{"kind":"shape","slide":2,"id":"31","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,443,19,3]}
+{"kind":"textbox","slide":2,"id":"32","role":"card label","text":"输入输出","textPreview":"输入输出","textChars":4,"textLines":1,"bbox":[551.3333333333333,416,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"33","role":"card body: 输入输出","text":"支持 text, image, audio, video\n四种输入模态，直接生成 4 到 15\n秒、480p/720p 的音视频结果。","textPreview":"支持 text, image, audio, video | 四种输入模态，直接生成 4 到 15 | 秒、480p/720p 的音视频结果。","textChars":67,"textLines":3,"bbox":[487.3333333333333,480,307.3333333333333,100]}
+{"kind":"shape","slide":2,"id":"34","role":"card panel: 任务范围","shapeType":"roundRect","bbox":[842.6666666666666,394,355.3333333333333,208]}
+{"kind":"shape","slide":2,"id":"35","role":"card accent: 任务范围","shapeType":"rect","bbox":[842.6666666666666,394,8,208]}
+{"kind":"shape","slide":2,"id":"36","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,418,54,54]}
+{"kind":"shape","slide":2,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,433,26,13]}
+{"kind":"shape","slide":2,"id":"38","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,442,26,13]}
+{"kind":"shape","slide":2,"id":"39","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,451,20,10]}
+{"kind":"textbox","slide":2,"id":"40","role":"card label","text":"任务范围","textPreview":"任务范围","textChars":4,"textLines":1,"bbox":[930.6666666666666,416,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"41","role":"card body: 任务范围","text":"覆盖 text-to-video,\nimage-to-video,\nreference-to-video、视频编辑、视频续写与多模态参考生成。","textPreview":"覆盖 text-to-video, | image-to-video, | reference-to-video、视频编辑、视频续写与多模态参考生成。","textChars":71,"textLines":3,"bbox":[866.6666666666666,480,307.3333333333333,100]}
+{"kind":"textbox","slide":2,"id":"42","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":3,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":3,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":3,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":3,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":3,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":3,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":3,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":3,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":3,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":3,"id":"11","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":3,"id":"12","role":"header","text":"CLAIMS","textPreview":"CLAIMS","textChars":6,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":3,"id":"13","role":"header","text":"03 / 09","textPreview":"03 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":3,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":3,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":3,"id":"16","role":"title","text":"作者最想强调的三件事","textPreview":"作者最想强调的三件事","textChars":10,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":3,"id":"17","role":"subtitle","text":"论文的贡献点主要不是新损失函数，而是“复杂世界建模 + 多模态可控 + 音视频一体化”的系统升级。","textPreview":"论文的贡献点主要不是新损失函数，而是“复杂世界建模 + 多模态可控 + 音视频一体化”的系统升级。","textChars":49,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":3,"id":"18","role":"metric panel: 统一输入接口","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":3,"id":"19","role":"metric accent: 统一输入接口","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":3,"id":"20","role":"metric value","text":"4 模态","textPreview":"4 模态","textChars":4,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":3,"id":"21","role":"metric label","text":"统一输入接口","textPreview":"统一输入接口","textChars":6,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":3,"id":"22","role":"metric note","text":"Text / Image / Audio / Video","textPreview":"Text / Image / Audio / Video","textChars":28,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":3,"id":"23","role":"metric panel: 原生生成时长","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":3,"id":"24","role":"metric accent: 原生生成时长","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":3,"id":"25","role":"metric value","text":"15 秒","textPreview":"15 秒","textChars":4,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":3,"id":"26","role":"metric label","text":"原生生成时长","textPreview":"原生生成时长","textChars":6,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":3,"id":"27","role":"metric note","text":"支持 4 到 15 秒音视频直接生成","textPreview":"支持 4 到 15 秒音视频直接生成","textChars":18,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":3,"id":"28","role":"metric panel: 原生输出分辨率","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":3,"id":"29","role":"metric accent: 原生输出分辨率","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":3,"id":"30","role":"metric value","text":"720p","textPreview":"720p","textChars":4,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":3,"id":"31","role":"metric label","text":"原生输出分辨率","textPreview":"原生输出分辨率","textChars":7,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":3,"id":"32","role":"metric note","text":"公开平台当前提供 480p 与 720p","textPreview":"公开平台当前提供 480p 与 720p","textChars":20,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":3,"id":"33","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":4,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":4,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":4,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":4,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":4,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":4,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":4,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":4,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":4,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":4,"id":"11","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":4,"id":"12","role":"header","text":"CAPABILITIES","textPreview":"CAPABILITIES","textChars":12,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":4,"id":"13","role":"header","text":"04 / 09","textPreview":"04 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":4,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":4,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":4,"id":"16","role":"title","text":"能力版图比传统 T2V 更宽","textPreview":"能力版图比传统 T2V 更宽","textChars":14,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":4,"id":"17","role":"subtitle","text":"Seedance 2.0 强调的是“参考 + 编辑 + 连续镜头 + 音画同步”的组合式创作能力。","textPreview":"Seedance 2.0 强调的是“参考 + 编辑 + 连续镜头 + 音画同步”的组合式创作能力。","textChars":49,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":4,"id":"18","role":"card panel: 参考生成","shapeType":"roundRect","bbox":[84,394,355.3333333333333,208]}
+{"kind":"shape","slide":4,"id":"19","role":"card accent: 参考生成","shapeType":"rect","bbox":[84,394,8,208]}
+{"kind":"shape","slide":4,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[106,418,54,54]}
+{"kind":"shape","slide":4,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[122,447,6,12]}
+{"kind":"shape","slide":4,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[131,439,6,20]}
+{"kind":"shape","slide":4,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[140,432,6,27]}
+{"kind":"textbox","slide":4,"id":"24","role":"card label","text":"参考生成","textPreview":"参考生成","textChars":4,"textLines":1,"bbox":[172,416,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"25","role":"card body: 参考生成","text":"可组合使用图像、视频、音频等参考信号，约束构图、镜头语言、动作节奏和声音特征。","textPreview":"可组合使用图像、视频、音频等参考信号，约束构图、镜头语言、动作节奏和声音特征。","textChars":39,"textLines":1,"bbox":[108,480,307.3333333333333,100]}
+{"kind":"shape","slide":4,"id":"26","role":"card panel: 编辑与续写","shapeType":"roundRect","bbox":[463.3333333333333,394,355.3333333333333,208]}
+{"kind":"shape","slide":4,"id":"27","role":"card accent: 编辑与续写","shapeType":"rect","bbox":[463.3333333333333,394,8,208]}
+{"kind":"shape","slide":4,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,418,54,54]}
+{"kind":"shape","slide":4,"id":"29","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,436,10,10]}
+{"kind":"shape","slide":4,"id":"30","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,445,10,10]}
+{"kind":"shape","slide":4,"id":"31","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,443,19,3]}
+{"kind":"textbox","slide":4,"id":"32","role":"card label","text":"编辑与续写","textPreview":"编辑与续写","textChars":5,"textLines":1,"bbox":[551.3333333333333,416,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"33","role":"card body: 编辑与续写","text":"支持对指定片段、角色、动作或情节进行定向修改，也支持延续已有镜头生成后续内容。","textPreview":"支持对指定片段、角色、动作或情节进行定向修改，也支持延续已有镜头生成后续内容。","textChars":39,"textLines":1,"bbox":[487.3333333333333,480,307.3333333333333,100]}
+{"kind":"shape","slide":4,"id":"34","role":"card panel: 导演能力","shapeType":"roundRect","bbox":[842.6666666666666,394,355.3333333333333,208]}
+{"kind":"shape","slide":4,"id":"35","role":"card accent: 导演能力","shapeType":"rect","bbox":[842.6666666666666,394,8,208]}
+{"kind":"shape","slide":4,"id":"36","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,418,54,54]}
+{"kind":"shape","slide":4,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,433,26,13]}
+{"kind":"shape","slide":4,"id":"38","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,442,26,13]}
+{"kind":"shape","slide":4,"id":"39","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,451,20,10]}
+{"kind":"textbox","slide":4,"id":"40","role":"card label","text":"导演能力","textPreview":"导演能力","textChars":4,"textLines":1,"bbox":[930.6666666666666,416,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"41","role":"card body: 导演能力","text":"作者声称模型具备基础 shot planning 与\ncinematographic\nreasoning，能处理多镜头、多角度和叙事节奏。","textPreview":"作者声称模型具备基础 shot planning 与 | cinematographic | reasoning，能处理多镜头、多角度和叙事节奏。","textChars":69,"textLines":3,"bbox":[866.6666666666666,480,307.3333333333333,100]}
+{"kind":"textbox","slide":4,"id":"42","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":5,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":5,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":5,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":5,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":5,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":5,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":5,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":5,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":5,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":5,"id":"11","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":5,"id":"12","role":"header","text":"EVALUATION","textPreview":"EVALUATION","textChars":10,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":5,"id":"13","role":"header","text":"05 / 09","textPreview":"05 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":5,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":5,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":5,"id":"16","role":"title","text":"评测设计覆盖三类主任务","textPreview":"评测设计覆盖三类主任务","textChars":11,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":5,"id":"17","role":"subtitle","text":"作者与媒体行业专家共同建立 benchmark，核心考察视频质量、音频质量、指令跟随与参考一致性。","textPreview":"作者与媒体行业专家共同建立 benchmark，核心考察视频质量、音频质量、指令跟随与参考一致性。","textChars":49,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":5,"id":"18","role":"card panel: T2V","shapeType":"roundRect","bbox":[84,394,355.3333333333333,208]}
+{"kind":"shape","slide":5,"id":"19","role":"card accent: T2V","shapeType":"rect","bbox":[84,394,8,208]}
+{"kind":"shape","slide":5,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[106,418,54,54]}
+{"kind":"shape","slide":5,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[122,447,6,12]}
+{"kind":"shape","slide":5,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[131,439,6,20]}
+{"kind":"shape","slide":5,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[140,432,6,27]}
+{"kind":"textbox","slide":5,"id":"24","role":"card label","text":"T2V","textPreview":"T2V","textChars":3,"textLines":1,"bbox":[172,416,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"25","role":"card body: T2V","text":"Text-to-Video 对比 Sora 2\nPro、Veo 3.1、Kling 3.0\n等商业模型，关注运动、美学与音画同步。","textPreview":"Text-to-Video 对比 Sora 2 | Pro、Veo 3.1、Kling 3.0 | 等商业模型，关注运动、美学与音画同步。","textChars":65,"textLines":3,"bbox":[108,480,307.3333333333333,100]}
+{"kind":"shape","slide":5,"id":"26","role":"card panel: I2V","shapeType":"roundRect","bbox":[463.3333333333333,394,355.3333333333333,208]}
+{"kind":"shape","slide":5,"id":"27","role":"card accent: I2V","shapeType":"rect","bbox":[463.3333333333333,394,8,208]}
+{"kind":"shape","slide":5,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,418,54,54]}
+{"kind":"shape","slide":5,"id":"29","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,436,10,10]}
+{"kind":"shape","slide":5,"id":"30","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,445,10,10]}
+{"kind":"shape","slide":5,"id":"31","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,443,19,3]}
+{"kind":"textbox","slide":5,"id":"32","role":"card label","text":"I2V","textPreview":"I2V","textChars":3,"textLines":1,"bbox":[551.3333333333333,416,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"33","role":"card body: I2V","text":"Image-to-Video\n更强调图像保持、复杂运动稳定性、镜头语言表达以及音频跟随能力。","textPreview":"Image-to-Video | 更强调图像保持、复杂运动稳定性、镜头语言表达以及音频跟随能力。","textChars":46,"textLines":2,"bbox":[487.3333333333333,480,307.3333333333333,100]}
+{"kind":"shape","slide":5,"id":"34","role":"card panel: R2V / 编辑","shapeType":"roundRect","bbox":[842.6666666666666,394,355.3333333333333,208]}
+{"kind":"shape","slide":5,"id":"35","role":"card accent: R2V / 编辑","shapeType":"rect","bbox":[842.6666666666666,394,8,208]}
+{"kind":"shape","slide":5,"id":"36","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,418,54,54]}
+{"kind":"shape","slide":5,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,433,26,13]}
+{"kind":"shape","slide":5,"id":"38","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,442,26,13]}
+{"kind":"shape","slide":5,"id":"39","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,451,20,10]}
+{"kind":"textbox","slide":5,"id":"40","role":"card label","text":"R2V / 编辑","textPreview":"R2V / 编辑","textChars":8,"textLines":1,"bbox":[930.6666666666666,416,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"41","role":"card body: R2V / 编辑","text":"Reference-to-Video 与编辑任务重点看\nmulti-modal task\nfollowing、editing\nconsistency 和 reference\nalignment。","textPreview":"Reference-to-Video 与编辑任务重点看 | multi-modal task | following、editing | consistency 和 reference | alignment。","textChars":97,"textLines":5,"bbox":[866.6666666666666,480,307.3333333333333,100]}
+{"kind":"textbox","slide":5,"id":"42","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":6,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":6,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":6,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":6,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":6,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":6,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":6,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":6,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":6,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":6,"id":"11","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":6,"id":"12","role":"header","text":"RESULTS","textPreview":"RESULTS","textChars":7,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":6,"id":"13","role":"header","text":"06 / 09","textPreview":"06 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":6,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":6,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":6,"id":"16","role":"title","text":"Text-to-Video 上的核心结果","textPreview":"Text-to-Video 上的核心结果","textChars":20,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":6,"id":"17","role":"subtitle","text":"论文最强的证据是：在自建 SeedVideoBench 2.0 与偏好测试里，Seedance 2.0 在多个维度都排在第一。","textPreview":"论文最强的证据是：在自建 SeedVideoBench 2.0 与偏好测试里，Seedance 2.0 在多个维度都排在第一。","textChars":63,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":6,"id":"18","role":"metric panel: Motion Quality","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":6,"id":"19","role":"metric accent: Motion Quality","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":6,"id":"20","role":"metric value","text":"3.75","textPreview":"3.75","textChars":4,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":6,"id":"21","role":"metric label","text":"Motion Quality","textPreview":"Motion Quality","textChars":14,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":6,"id":"22","role":"metric note","text":"Table 1；比第二名至少高 0.65","textPreview":"Table 1；比第二名至少高 0.65","textChars":20,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":6,"id":"23","role":"metric panel: 相对 Seedance 1.5 平均提升","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":6,"id":"24","role":"metric accent: 相对 Seedance 1.5 平均提升","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":6,"id":"25","role":"metric value","text":"+0.86","textPreview":"+0.86","textChars":5,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":6,"id":"26","role":"metric label","text":"相对 Seedance 1.5 平均提升","textPreview":"相对 Seedance 1.5 平均提升","textChars":20,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":6,"id":"27","role":"metric note","text":"六个 T2V 维度平均增幅","textPreview":"六个 T2V 维度平均增幅","textChars":13,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":6,"id":"28","role":"metric panel: 偏好胜率提升最大项","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":6,"id":"29","role":"metric accent: 偏好胜率提升最大项","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":6,"id":"30","role":"metric value","text":"26.92%","textPreview":"26.92%","textChars":6,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":6,"id":"31","role":"metric label","text":"偏好胜率提升最大项","textPreview":"偏好胜率提升最大项","textChars":9,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":6,"id":"32","role":"metric note","text":"Audio Prompt Following 用户偏好提升","textPreview":"Audio Prompt Following 用户偏好提升","textChars":29,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":6,"id":"33","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":7,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":7,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":7,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":7,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":7,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":7,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":7,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":7,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":7,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":7,"id":"11","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":7,"id":"12","role":"header","text":"STRENGTHS","textPreview":"STRENGTHS","textChars":9,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":7,"id":"13","role":"header","text":"07 / 09","textPreview":"07 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":7,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":7,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":7,"id":"16","role":"title","text":"从结果里能读出的真实优势","textPreview":"从结果里能读出的真实优势","textChars":12,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":7,"id":"17","role":"subtitle","text":"如果把宣传语降噪，这篇论文最可信的亮点主要落在运动、镜头语言、多模态参考和音画协同。","textPreview":"如果把宣传语降噪，这篇论文最可信的亮点主要落在运动、镜头语言、多模态参考和音画协同。","textChars":42,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":7,"id":"18","role":"card panel: 复杂运动","shapeType":"roundRect","bbox":[84,394,355.3333333333333,208]}
+{"kind":"shape","slide":7,"id":"19","role":"card accent: 复杂运动","shapeType":"rect","bbox":[84,394,8,208]}
+{"kind":"shape","slide":7,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[106,418,54,54]}
+{"kind":"shape","slide":7,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[122,447,6,12]}
+{"kind":"shape","slide":7,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[131,439,6,20]}
+{"kind":"shape","slide":7,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[140,432,6,27]}
+{"kind":"textbox","slide":7,"id":"24","role":"card label","text":"复杂运动","textPreview":"复杂运动","textChars":4,"textLines":1,"bbox":[172,416,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"25","role":"card body: 复杂运动","text":"论文多次强调\nsports、combat、micro-expression\n等高动态场景，认为其物理合理性和时序稳定性明显提升。","textPreview":"论文多次强调 | sports、combat、micro-expression | 等高动态场景，认为其物理合理性和时序稳定性明显提升。","textChars":64,"textLines":3,"bbox":[108,480,307.3333333333333,100]}
+{"kind":"shape","slide":7,"id":"26","role":"card panel: 镜头与叙事","shapeType":"roundRect","bbox":[463.3333333333333,394,355.3333333333333,208]}
+{"kind":"shape","slide":7,"id":"27","role":"card accent: 镜头与叙事","shapeType":"rect","bbox":[463.3333333333333,394,8,208]}
+{"kind":"shape","slide":7,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,418,54,54]}
+{"kind":"shape","slide":7,"id":"29","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,436,10,10]}
+{"kind":"shape","slide":7,"id":"30","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,445,10,10]}
+{"kind":"shape","slide":7,"id":"31","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,443,19,3]}
+{"kind":"textbox","slide":7,"id":"32","role":"card label","text":"镜头与叙事","textPreview":"镜头与叙事","textChars":5,"textLines":1,"bbox":[551.3333333333333,416,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"33","role":"card body: 镜头与叙事","text":"不仅追求单帧漂亮，还强调多镜头、多角度、镜头调度和\nnarrative pacing，这更贴近真实视频生产。","textPreview":"不仅追求单帧漂亮，还强调多镜头、多角度、镜头调度和 | narrative pacing，这更贴近真实视频生产。","textChars":54,"textLines":2,"bbox":[487.3333333333333,480,307.3333333333333,100]}
+{"kind":"shape","slide":7,"id":"34","role":"card panel: 音视频一体","shapeType":"roundRect","bbox":[842.6666666666666,394,355.3333333333333,208]}
+{"kind":"shape","slide":7,"id":"35","role":"card accent: 音视频一体","shapeType":"rect","bbox":[842.6666666666666,394,8,208]}
+{"kind":"shape","slide":7,"id":"36","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,418,54,54]}
+{"kind":"shape","slide":7,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,433,26,13]}
+{"kind":"shape","slide":7,"id":"38","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,442,26,13]}
+{"kind":"shape","slide":7,"id":"39","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,451,20,10]}
+{"kind":"textbox","slide":7,"id":"40","role":"card label","text":"音视频一体","textPreview":"音视频一体","textChars":5,"textLines":1,"bbox":[930.6666666666666,416,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"41","role":"card body: 音视频一体","text":"论文把 binaural\naudio、dialogue、ambient sound\n与视觉动作同步作为差异化卖点，而不是把音频视作外挂模块。","textPreview":"论文把 binaural | audio、dialogue、ambient sound | 与视觉动作同步作为差异化卖点，而不是把音频视作外挂模块。","textChars":70,"textLines":3,"bbox":[866.6666666666666,480,307.3333333333333,100]}
+{"kind":"textbox","slide":7,"id":"42","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":8,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":8,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":8,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":8,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":8,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":8,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":8,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":8,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":8,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":8,"id":"11","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":8,"id":"12","role":"header","text":"CRITICAL READ","textPreview":"CRITICAL READ","textChars":13,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":8,"id":"13","role":"header","text":"08 / 09","textPreview":"08 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":8,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":8,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":8,"id":"16","role":"title","text":"这篇论文也有明显局限","textPreview":"这篇论文也有明显局限","textChars":10,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":8,"id":"17","role":"subtitle","text":"它很适合展示产品能力，但对研究复现与机制解释仍然不够透明，因此阅读时要分清“结果”与“原理”。","textPreview":"它很适合展示产品能力，但对研究复现与机制解释仍然不够透明，因此阅读时要分清“结果”与“原理”。","textChars":47,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":8,"id":"18","role":"card panel: 方法细节有限","shapeType":"roundRect","bbox":[84,394,355.3333333333333,208]}
+{"kind":"shape","slide":8,"id":"19","role":"card accent: 方法细节有限","shapeType":"rect","bbox":[84,394,8,208]}
+{"kind":"shape","slide":8,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[106,418,54,54]}
+{"kind":"shape","slide":8,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[122,447,6,12]}
+{"kind":"shape","slide":8,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[131,439,6,20]}
+{"kind":"shape","slide":8,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[140,432,6,27]}
+{"kind":"textbox","slide":8,"id":"24","role":"card label","text":"方法细节有限","textPreview":"方法细节有限","textChars":6,"textLines":1,"bbox":[172,416,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"25","role":"card body: 方法细节有限","text":"虽然反复提到 unified\narchitecture，但训练数据、模型规模、核心模块设计与消融实验公开得并不充分。","textPreview":"虽然反复提到 unified | architecture，但训练数据、模型规模、核心模块设计与消融实验公开得并不充分。","textChars":58,"textLines":2,"bbox":[108,480,307.3333333333333,100]}
+{"kind":"shape","slide":8,"id":"26","role":"card panel: 评测主导权在作者","shapeType":"roundRect","bbox":[463.3333333333333,394,355.3333333333333,208]}
+{"kind":"shape","slide":8,"id":"27","role":"card accent: 评测主导权在作者","shapeType":"rect","bbox":[463.3333333333333,394,8,208]}
+{"kind":"shape","slide":8,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,418,54,54]}
+{"kind":"shape","slide":8,"id":"29","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,436,10,10]}
+{"kind":"shape","slide":8,"id":"30","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,445,10,10]}
+{"kind":"shape","slide":8,"id":"31","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,443,19,3]}
+{"kind":"textbox","slide":8,"id":"32","role":"card label","text":"评测主导权在作者","textPreview":"评测主导权在作者","textChars":8,"textLines":1,"bbox":[551.3333333333333,416,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"33","role":"card body: 评测主导权在作者","text":"benchmark 与 public user test\n都由作者主导，维度很全，但仍可能天然偏向产品目标与内部\nprompt 设计。","textPreview":"benchmark 与 public user test | 都由作者主导，维度很全，但仍可能天然偏向产品目标与内部 | prompt 设计。","textChars":67,"textLines":3,"bbox":[487.3333333333333,480,307.3333333333333,100]}
+{"kind":"shape","slide":8,"id":"34","role":"card panel: 剩余问题仍存在","shapeType":"roundRect","bbox":[842.6666666666666,394,355.3333333333333,208]}
+{"kind":"shape","slide":8,"id":"35","role":"card accent: 剩余问题仍存在","shapeType":"rect","bbox":[842.6666666666666,394,8,208]}
+{"kind":"shape","slide":8,"id":"36","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,418,54,54]}
+{"kind":"shape","slide":8,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,433,26,13]}
+{"kind":"shape","slide":8,"id":"38","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,442,26,13]}
+{"kind":"shape","slide":8,"id":"39","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,451,20,10]}
+{"kind":"textbox","slide":8,"id":"40","role":"card label","text":"剩余问题仍存在","textPreview":"剩余问题仍存在","textChars":7,"textLines":1,"bbox":[930.6666666666666,416,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"41","role":"card body: 剩余问题仍存在","text":"论文自己也承认 multi-subject\nconsistency、text restoration\naccuracy 与复杂编辑任务还有优化空间。","textPreview":"论文自己也承认 multi-subject | consistency、text restoration | accuracy 与复杂编辑任务还有优化空间。","textChars":74,"textLines":3,"bbox":[866.6666666666666,480,307.3333333333333,100]}
+{"kind":"textbox","slide":8,"id":"42","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"shape","slide":9,"id":"2","role":"base background","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":9,"id":"3","role":"left accent band","shapeType":"rect","bbox":[0,0,22,720]}
+{"kind":"shape","slide":9,"id":"4","role":"left accent wash","shapeType":"rect","bbox":[22,0,58,720]}
+{"kind":"shape","slide":9,"id":"5","role":"top right halo","shapeType":"ellipse","bbox":[924,-96,420,420]}
+{"kind":"shape","slide":9,"id":"6","role":"top right halo small","shapeType":"ellipse","bbox":[1038,38,178,178]}
+{"kind":"shape","slide":9,"id":"7","role":"bottom right halo","shapeType":"ellipse","bbox":[972,474,356,356]}
+{"kind":"shape","slide":9,"id":"8","role":"content canvas","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":9,"id":"9","role":"content canvas outline","shapeType":"rect","bbox":[96,92,1088,548]}
+{"kind":"shape","slide":9,"id":"10","role":"footer rule","shapeType":"rect","bbox":[96,622,1088,1]}
+{"kind":"shape","slide":9,"id":"11","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":9,"id":"12","role":"header","text":"TAKEAWAYS","textPreview":"TAKEAWAYS","textChars":9,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":9,"id":"13","role":"header","text":"09 / 09","textPreview":"09 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":9,"id":"14","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":9,"id":"15","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":9,"id":"16","role":"title","text":"汇报收束：我们应该记住什么","textPreview":"汇报收束：我们应该记住什么","textChars":13,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":9,"id":"17","role":"subtitle","text":"如果只保留三句结论，这页就是最后落点，也适合用来引出讨论和问答。","textPreview":"如果只保留三句结论，这页就是最后落点，也适合用来引出讨论和问答。","textChars":32,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":9,"id":"18","role":"metric panel: 从单点生成走向创作工作流","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":9,"id":"19","role":"metric accent: 从单点生成走向创作工作流","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":9,"id":"20","role":"metric value","text":"系统化","textPreview":"系统化","textChars":3,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":9,"id":"21","role":"metric label","text":"从单点生成走向创作工作流","textPreview":"从单点生成走向创作工作流","textChars":12,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":9,"id":"22","role":"metric note","text":"统一参考、编辑、续写与原生音视频","textPreview":"统一参考、编辑、续写与原生音视频","textChars":16,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":9,"id":"23","role":"metric panel: 价值体现在可用度而不只是 demo","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":9,"id":"24","role":"metric accent: 价值体现在可用度而不只是 demo","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":9,"id":"25","role":"metric value","text":"产品化","textPreview":"产品化","textChars":3,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":9,"id":"26","role":"metric label","text":"价值体现在可用度而不只是 demo","textPreview":"价值体现在可用度而不只是 demo","textChars":17,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":9,"id":"27","role":"metric note","text":"广告、影视、游戏、解说等场景","textPreview":"广告、影视、游戏、解说等场景","textChars":14,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":9,"id":"28","role":"metric panel: 结果强于原理公开程度","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":9,"id":"29","role":"metric accent: 结果强于原理公开程度","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":9,"id":"30","role":"metric value","text":"未完全开放","textPreview":"未完全开放","textChars":5,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":9,"id":"31","role":"metric label","text":"结果强于原理公开程度","textPreview":"结果强于原理公开程度","textChars":10,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":9,"id":"32","role":"metric note","text":"读者更容易验证效果，较难复现方法","textPreview":"读者更容易验证效果，较难复现方法","textChars":16,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":9,"id":"33","role":"caption","text":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textPreview":"Source: arXiv:2604.14148 and the official Seedance 2.0 product page cited in the paper.","textChars":87,"textLines":1,"bbox":[64,674,980,22]}
